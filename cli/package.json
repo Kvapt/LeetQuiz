@@ -1,0 +1,16 @@
+{
+  "name": "leetquiz-cli",
+  "version": "1.0.0",
+  "description": "LeetQuiz hook script for Claude Code",
+  "main": "quiz.js",
+  "bin": {
+    "leetquiz": "./quiz.js"
+  },
+  "scripts": {
+    "quiz": "node quiz.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}
