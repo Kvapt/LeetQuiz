@@ -1,0 +1,69 @@
+{
+  "name": "leetquiz",
+  "displayName": "LeetQuiz",
+  "description": "Programming quizzes while your AI agent works — keep your skills sharp!",
+  "version": "1.0.0",
+  "publisher": "leetquiz",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Other", "Education"],
+  "keywords": ["leetcode", "quiz", "learning", "algorithms", "cursor", "ai"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "leetquiz",
+          "title": "LeetQuiz",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "leetquiz": [
+        {
+          "type": "webview",
+          "id": "leetquiz.quizView",
+          "name": "Quiz"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "leetquiz.nextQuestion",
+        "title": "LeetQuiz: New Question"
+      },
+      {
+        "command": "leetquiz.openPanel",
+        "title": "LeetQuiz: Open Quiz Panel"
+      },
+      {
+        "command": "leetquiz.resetScore",
+        "title": "LeetQuiz: Reset Score"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "leetquiz.nextQuestion",
+        "key": "ctrl+shift+q",
+        "mac": "cmd+shift+q"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "@vscode/vsce": "^2.0.0"
+  },
+  "license": "MIT"
+}
